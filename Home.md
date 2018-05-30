@@ -1,6 +1,6 @@
 Steps to send email for the day:
 
-1. Create a sub-directory of headshot-emailer/ where all headshot images for that day reside.
+1. Create a sub-directory of Documents/_headshot-emailer/ where all headshot images for that day reside.
 
 2. Open a command-line terminal, which on a Mac is called Terminal.app
 
