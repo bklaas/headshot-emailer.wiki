@@ -6,7 +6,8 @@ Steps to send email for the day:
 
 3. type:
 
-`    cd headshot-emailer/`
+`    cd Documents`
+`    cd _headshot-emailer/`
 
 4. see what will happen by issuing a dry run of the command:
 
